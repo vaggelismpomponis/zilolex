@@ -73,6 +73,7 @@ export function Footer() {
               <li><Link href="/partnerships" className="hover:text-white transition-colors">{t.nav.partnerships}</Link></li>
               <li><Link href="/about" className="hover:text-white transition-colors">{t.nav.about}</Link></li>
               <li><Link href="/contact" className="hover:text-white transition-colors">{t.nav.contact}</Link></li>
+              <li><Link href="/terms" className="hover:text-white transition-colors">{t.footer.termsOfUse}</Link></li>
             </ul>
           </div>
 

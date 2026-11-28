@@ -1,55 +1,55 @@
 import { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/seo";
+
+const LAST_MODIFIED = "2026-11-28";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://zilolex.gr";
-  const currentDate = new Date();
-
   return [
     {
-      url: baseUrl,
-      lastModified: currentDate,
+      url: SITE_URL,
+      lastModified: LAST_MODIFIED,
       changeFrequency: "weekly",
       priority: 1.0,
     },
     {
-      url: `${baseUrl}/services`,
-      lastModified: currentDate,
+      url: `${SITE_URL}/services`,
+      lastModified: LAST_MODIFIED,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/employers`,
-      lastModified: currentDate,
+      url: `${SITE_URL}/employers`,
+      lastModified: LAST_MODIFIED,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/students`,
-      lastModified: currentDate,
+      url: `${SITE_URL}/students`,
+      lastModified: LAST_MODIFIED,
       changeFrequency: "weekly",
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/partnerships`,
-      lastModified: currentDate,
+      url: `${SITE_URL}/partnerships`,
+      lastModified: LAST_MODIFIED,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/about`,
-      lastModified: currentDate,
+      url: `${SITE_URL}/about`,
+      lastModified: LAST_MODIFIED,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/contact`,
-      lastModified: currentDate,
+      url: `${SITE_URL}/contact`,
+      lastModified: LAST_MODIFIED,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/terms`,
-      lastModified: currentDate,
+      url: `${SITE_URL}/terms`,
+      lastModified: LAST_MODIFIED,
       changeFrequency: "yearly",
       priority: 0.5,
     },

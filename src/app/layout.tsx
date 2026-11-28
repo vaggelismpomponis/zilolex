@@ -4,6 +4,7 @@ import "./globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { CookieConsent } from "@/components/CookieConsent";
 import { LegalModal } from "@/components/LegalModal";
+import { SITE_URL } from "@/lib/seo";
 
 const inter = Inter({
   variable: "--font-sans",
@@ -25,7 +26,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://zilolex.gr"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "ZILOLEX | Συνδέουμε Ανθρώπους, Ευκαιρίες & Τόπους",
     template: "%s | ZILOLEX",
@@ -57,7 +58,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "el_GR",
     alternateLocale: ["en_US"],
-    url: "https://zilolex.gr",
+    url: SITE_URL,
     title: "ZILOLEX | Συνδέουμε Ανθρώπους, Ευκαιρίες & Τόπους",
     description:
       "Συντονισμός αναζήτησης και επιλογής προσωπικού, μετάκλησης, μετακίνησης και διαμονής εργαζομένων από τρίτες χώρες στην Ελλάδα.",
@@ -87,6 +88,9 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+    ? { verification: { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION } }
+    : {}),
 };
 
 export default function RootLayout({
@@ -100,7 +104,7 @@ export default function RootLayout({
     name: "ZILOLEX",
     description:
       "Συντονισμός αναζήτησης και επιλογής προσωπικού, μετάκλησης, μετακίνησης και διαμονής εργαζομένων από τρίτες χώρες στην Ελλάδα.",
-    url: "https://zilolex.gr",
+    url: SITE_URL,
     telephone: "+30 694 253 0100",
     address: {
       "@type": "PostalAddress",

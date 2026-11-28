@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { HeroPillars } from "@/components/HeroPillars";
@@ -6,6 +7,15 @@ import { SectorsSection } from "@/components/SectorsSection";
 import { HomeCtaSection } from "@/components/HomeCtaSection";
 import { Footer } from "@/components/Footer";
 import { BackToTop } from "@/components/BackToTop";
+import { buildPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildPageMetadata({
+  title: "ZILOLEX | Συνδέουμε Ανθρώπους, Ευκαιρίες & Τόπους",
+  description:
+    "Συντονισμός αναζήτησης και επιλογής προσωπικού, μετάκλησης, μετακίνησης και διαμονής εργαζομένων και φοιτητών από τρίτες χώρες στην Ελλάδα.",
+  path: "/",
+  absoluteTitle: true,
+});
 
 export default function Home() {
   return (
