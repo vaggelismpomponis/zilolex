@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://zilolex.gr"
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.zilolex.gr"
 ).replace(/\/+$/, "");
 
 export const SITE_NAME = "ZILOLEX";
