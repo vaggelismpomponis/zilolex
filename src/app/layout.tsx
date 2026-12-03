@@ -48,6 +48,7 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
       { url: "/favicon.ico", sizes: "any" },
     ],
     apple: [
@@ -100,25 +101,49 @@ export default function RootLayout({
 }>) {
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "EmploymentAgency",
-    name: "ZILOLEX",
-    description:
-      "Συντονισμός αναζήτησης και επιλογής προσωπικού, μετάκλησης, μετακίνησης και διαμονής εργαζομένων από τρίτες χώρες στην Ελλάδα.",
-    url: SITE_URL,
-    telephone: "+30 694 253 0100",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Λεωφ. Αμφιθέας 77",
-      addressLocality: "Παλαιό Φάληρο, Αθήνα",
-      postalCode: "17564",
-      addressCountry: "GR",
-    },
-    areaServed: "GR",
-    serviceType: [
-      "Αναζήτηση & Επιλογή Προσωπικού",
-      "Συντονισμός Μετάκλησης & Διαδικασιών",
-      "Οργάνωση Μετακίνησης & Άφιξης",
-      "Εξεύρεση & Διαχείριση Στέγασης Εργαζομένων",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        name: "ZILOLEX",
+        alternateName: ["Zilolex", "ZILOLEX Ε.Ε.", "zilolex.gr"],
+        url: SITE_URL,
+        inLanguage: ["el-GR", "en-US"],
+        publisher: { "@id": `${SITE_URL}/#organization` },
+      },
+      {
+        "@type": "EmploymentAgency",
+        "@id": `${SITE_URL}/#organization`,
+        name: "ZILOLEX",
+        legalName: "ZILOLEX Ε.Ε.",
+        alternateName: ["Zilolex", "ZILOLEX E.E."],
+        description:
+          "Συντονισμός αναζήτησης και επιλογής προσωπικού, μετάκλησης, μετακίνησης και διαμονής εργαζομένων από τρίτες χώρες στην Ελλάδα.",
+        url: SITE_URL,
+        logo: {
+          "@type": "ImageObject",
+          url: `${SITE_URL}/icon-512.png`,
+          width: 512,
+          height: 512,
+        },
+        image: `${SITE_URL}/brand/og-image.png`,
+        email: "sales@zilolex.gr",
+        telephone: "+30 694 253 0100",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "Λεωφ. Αμφιθέας 77",
+          addressLocality: "Παλαιό Φάληρο, Αθήνα",
+          postalCode: "17564",
+          addressCountry: "GR",
+        },
+        areaServed: "GR",
+        serviceType: [
+          "Αναζήτηση & Επιλογή Προσωπικού",
+          "Συντονισμός Μετάκλησης & Διαδικασιών",
+          "Οργάνωση Μετακίνησης & Άφιξης",
+          "Εξεύρεση & Διαχείριση Στέγασης Εργαζομένων",
+        ],
+      },
     ],
   };
 
