@@ -7,7 +7,7 @@ export const translations = {
     },
     nav: {
       brand: "ZILOLEX",
-      tagline: "Συνδέουμε Ανθρώπους, Ευκαιρίες & Τόπους",
+      tagline: "Ολοκληρωμένες Υπηρεσίες Μετάκλησης & εγκατάστασης",
       home: "Αρχική",
       services: "Υπηρεσίες",
       employers: "Για Εργοδότες",
@@ -635,7 +635,7 @@ export const translations = {
       },
     },
     footer: {
-      brandDesc: "Συνδέουμε Ανθρώπους, Ευκαιρίες & Τόπους. Υποστήριξη και συντονισμός αναζήτησης, μετάκλησης, μετακίνησης και στέγασης εργαζομένων στην Ελλάδα.",
+      brandDesc: "Ολοκληρωμένες Υπηρεσίες Μετάκλησης & εγκατάστασης. Υποστήριξη και συντονισμός αναζήτησης, μετάκλησης, μετακίνησης και στέγασης εργαζομένων στην Ελλάδα.",
       quickLinks: "Πλοήγηση",
       sectorsTitle: "Κλάδοι",
       legalTitle: "Διαφάνεια & Νομικό Πλαίσιο",
@@ -643,7 +643,7 @@ export const translations = {
       privacyPolicy: "Πολιτική Απορρήτου",
       termsOfUse: "Όροι Χρήσης",
       cookieSettings: "Ρυθμίσεις Cookies",
-      copyright: "© 2026 ZILOLEX. Συνδέουμε Ανθρώπους, Ευκαιρίες & Τόπους. Με επιφύλαξη παντός δικαιώματος.",
+      copyright: "© 2026 ZILOLEX. Ολοκληρωμένες Υπηρεσίες Μετάκλησης & εγκατάστασης. Με επιφύλαξη παντός δικαιώματος.",
     },
     cookieConsent: {
       tag: "GDPR & Cookies",
@@ -683,7 +683,7 @@ export const translations = {
     },
     nav: {
       brand: "ZILOLEX",
-      tagline: "Connecting People, Opportunities & Places",
+      tagline: "Comprehensive Relocation & Settlement Services",
       home: "Home",
       services: "Services",
       employers: "For Employers",
@@ -1311,7 +1311,7 @@ export const translations = {
       },
     },
     footer: {
-      brandDesc: "Connecting People, Opportunities & Places. Coordinating talent sourcing, relocation procedures, travel, and accommodation in Greece.",
+      brandDesc: "Comprehensive Relocation & Settlement Services. Coordinating talent sourcing, relocation procedures, travel, and accommodation in Greece.",
       quickLinks: "Navigation",
       sectorsTitle: "Sectors",
       legalTitle: "Transparency & Legal Framework",
@@ -1319,7 +1319,7 @@ export const translations = {
       privacyPolicy: "Privacy Policy",
       termsOfUse: "Terms of Use",
       cookieSettings: "Cookie Settings",
-      copyright: "© 2026 ZILOLEX. Connecting People, Opportunities & Places. All rights reserved.",
+      copyright: "© 2026 ZILOLEX. Comprehensive Relocation & Settlement Services. All rights reserved.",
     },
     cookieConsent: {
       tag: "GDPR & Cookies",
