@@ -430,8 +430,8 @@ export const translations = {
     about: {
       tag: "Σχετικά με Εμάς",
       title: "Η Εταιρεία",
-      lead: "Η Zilolex είναι εταιρεία με έδρα στην Ελλάδα. Συντονίζουμε την αναζήτηση και τη μετεγκατάσταση προσωπικού, υποστηρίζουμε τις διαδικασίες μετάκλησης και φροντίζουμε τη στέγαση και τη φοιτητική κινητικότητα.",
-      body: "Στόχος μας είναι να κάνουμε πιο απλή την αναζήτηση προσωπικού, τη μετεγκατάσταση και την εγκατάσταση στην Ελλάδα, τόσο για τις επιχειρήσεις όσο και για τους ανθρώπους που μετακομίζουν.",
+      lead: "Η Zilolex είναι εταιρεία με έδρα την Ελλάδα, που εξειδικεύεται στη διεθνή αναζήτηση και επιλογή προσωπικού για την κάλυψη των αναγκών των επιχειρήσεων. Αναλαμβάνουμε τον συντονισμό και τη διεκπεραίωση των διαδικασιών μετάκλησης εργαζομένων από τρίτες χώρες, ώστε οι επιχειρήσεις να αποκτούν πρόσβαση σε ανθρώπινο δυναμικό από το εξωτερικό, το οποίο προσλαμβάνεται απευθείας από τις ίδιες και εντάσσεται στο δικό τους μισθολόγιο (payroll). Παράλληλα, παρέχουμε υποστήριξη για την εξεύρεση λύσεων στέγασης και αναπτύσσουμε υπηρεσίες φοιτητικής κινητικότητας.",
+      body: "Στόχος μας είναι να απλοποιούμε τη διαδικασία διεθνούς αναζήτησης προσωπικού και μετάκλησης, μειώνοντας τον διοικητικό και οργανωτικό φόρτο των επιχειρήσεων και προσφέροντας παράλληλα αξιόπιστες λύσεις σε ανθρώπους που επιθυμούν να εργαστούν ή να σπουδάσουν στην Ελλάδα.",
       missionTitle: "Αποστολή",
       missionText: "Να διευκολύνουμε την κινητικότητα εργαζομένων και φοιτητών, συνδέοντας ανθρώπους με ευκαιρίες και στηρίζοντάς τους με αξιοπιστία σε όλη τη διαδρομή της μετεγκατάστασης.",
       visionTitle: "Όραμα",
@@ -1106,8 +1106,8 @@ export const translations = {
     about: {
       tag: "About Us",
       title: "The Company",
-      lead: "Zilolex is a company headquartered in Greece. We coordinate candidate sourcing and personnel relocation, support migration procedures, and arrange worker accommodation and student mobility.",
-      body: "Our mission is to simplify talent acquisition, relocation, and settlement in Greece for both enterprises and arriving personnel.",
+      lead: "Zilolex is a company based in Greece, specializing in international candidate sourcing and selection to meet business staffing needs. We coordinate and manage work-permit and relocation procedures for third-country workers, giving enterprises access to international talent hired directly onto their own payroll. At the same time, we provide support in sourcing accommodation solutions and develop student mobility services.",
+      body: "Our goal is to simplify the process of international recruitment and workforce relocation, reducing the administrative and organizational burden on businesses while offering reliable solutions to people wishing to work or study in Greece.",
       missionTitle: "Our Mission",
       missionText: "To facilitate workforce and student mobility, connecting people with opportunities and supporting them with reliability throughout their relocation journey.",
       visionTitle: "Our Vision",
